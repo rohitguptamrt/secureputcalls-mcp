@@ -15,7 +15,7 @@ Wheel strategy research for options income traders, inside Claude, ChatGPT, Curs
 
 | Tool | What it returns |
 |---|---|
-| `get_wheel_candidates` | Cash-secured puts and covered calls from the Wheel Screener's weekday scan (about 3:30 PM ET), with cushion, capital required, return, delta, liquidity, a 0-100 wheel score and earnings before expiry,capital, days to expiry, sector, score, "no earnings before expiry". |
+| `get_wheel_candidates` | Cash-secured puts and covered calls from the Wheel Screener's weekday scan (about 3:30 PM ET), with cushion, capital required, return, delta, liquidity, a 0-100 wheel score and earnings before expiry. Filter by capital, days to expiry, sector, score or "no earnings before expiry" (Premium and Pro). |
 | `get_symbol_risk` | One ticker's best puts and covered calls from the Wheel Screener, with earnings before expiry and tail-risk scores, plus liquidity and squeeze metrics during market hours. |
 | `get_market_conditions` | Today's conditions for selling options: a favorable, caution or avoid verdict from SPY implied volatility, term structure, the expected weekly move and the put/call ratio. Conditions, not forecasts. |
 | `analyze_option_position` | Any short put or covered call you describe, even one at your broker: cushion, cost to close, delta, profit captured, earnings before expiry, a take-profit / let-expire / roll read, and roll candidates that never move to a riskier strike. |
@@ -64,7 +64,7 @@ Your client opens a browser window to sign in the first time.
 ## Support
 
 - Docs: https://secureputcalls.com/claude-connector?utm_source=github
-- Contact form : https://secureputcalls.com/contact
+- Contact form: https://secureputcalls.com/contact
 - Privacy: https://secureputcalls.com/privacy
 
 ## License
