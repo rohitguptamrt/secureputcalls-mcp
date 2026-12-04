@@ -8,20 +8,20 @@ Wheel strategy research for options income traders, inside Claude, ChatGPT, Curs
 
 - **Server URL:** `https://secureputcalls.com/mcp` (Streamable HTTP)
 - **Sign-in:** OAuth 2.0 with your SecurePutCalls account (free plan available). No API key or setup needed.
-- **Website:** https://secureputcalls.com/claude-connector
+- **Website:** [https://secureputcalls.com/claude-connector](https://secureputcalls.com/claude-connector?utm_source=claude_directory)
 - **Server card:** https://secureputcalls.com/.well-known/mcp/server-card.json
 
 ## Tools
 
 | Tool | What it returns |
 |---|---|
-| `get_wheel_candidates` | Cash-secured puts and covered calls from the Wheel Screener's weekday scan: strike, expiration, cushion, capital, annual return, delta, liquidity, a 0-100 wheel score, and earnings before expiry. Filter by capital, DTE, sector, score, or "no earnings before expiry". |
-| `get_symbol_risk` | One ticker's best puts and calls, tail-risk scores, and (in market hours) liquidity, gamma and short-squeeze metrics. |
-| `get_market_conditions` | Today's conditions for selling options: favorable / caution / avoid, from SPY implied volatility, term structure, expected weekly move and put/call ratio. |
-| `analyze_option_position` | Any short put or covered call you describe: cushion, cost to close, delta, profit captured, earnings before expiry, a take-profit / let-expire / roll read, and up to 5 roll candidates that never move to a riskier strike. |
-| `get_roll_suggestions` | Your tracked positions expiring soon, each with the same analysis and roll candidates (Premium and Pro). |
-| `get_my_positions` | Your tracked positions with live cushion, risk level and earnings before expiry. |
-| `get_weekly_picks` | Your Weekly Picks paper trades and their results. |
+| `get_wheel_candidates` | Cash-secured puts and covered calls from the Wheel Screener's weekday scan (about 3:30 PM ET), with cushion, capital required, return, delta, liquidity, a 0-100 wheel score and earnings before expiry.. |
+| `get_symbol_risk` | One ticker's best puts and covered calls from the Wheel Screener, with earnings before expiry and tail-risk scores, plus liquidity and squeeze metrics during market hours. |
+| `get_market_conditions` | Today's conditions for selling options: a favorable, caution or avoid verdict from SPY implied volatility, term structure, the expected weekly move and the put/call ratio. Conditions, not forecasts. |
+| `analyze_option_position` | Any short put or covered call you describe, even one at your broker: cushion, cost to close, delta, profit captured, earnings before expiry, a take-profit / let-expire / roll read, and roll candidates that never move to a riskier strike. |
+| `get_roll_suggestions` | Your tracked puts and covered calls that expire soon, each with the same read and its best roll candidates (Premium and Pro). |
+| `get_my_positions` | Your tracked positions with risk calculated when you ask: current price, days to expiry, cushion to the strike, a risk level and earnings before expiry.|
+| `get_weekly_picks` | Your Weekly Picks paper trades, with results for closed weeks and how each result was valued. |
 
 ## Plans
 
@@ -63,8 +63,8 @@ Your client opens a browser window to sign in the first time.
 
 ## Support
 
-- Docs: https://secureputcalls.com/claude-connector
-- Support: pritima@secureputcalls.com
+- Docs: https://secureputcalls.com/claude-connector?utm_source=claude_directory
+- Support: [pritima@secureputcalls.com](https://secureputcalls.com/contact)
 - Privacy: https://secureputcalls.com/privacy
 
 ## License
