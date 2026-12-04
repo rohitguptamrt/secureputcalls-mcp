@@ -7,7 +7,7 @@ Wheel strategy research for options income traders, inside Claude, ChatGPT, Curs
 **Read-only.** SecurePutCalls never places trades. Educational information, not investment advice.
 
 - **Server URL:** `https://secureputcalls.com/mcp` (Streamable HTTP)
-- **Sign-in:** OAuth 2.0 with your SecurePutCalls account (free plan available), or a Pro API key as a Bearer token
+- **Sign-in:** OAuth 2.0 with your SecurePutCalls account (free plan available). No API key or setup needed.
 - **Website:** https://secureputcalls.com/claude-connector
 - **Server card:** https://secureputcalls.com/.well-known/mcp/server-card.json
 
@@ -27,15 +27,15 @@ Wheel strategy research for options income traders, inside Claude, ChatGPT, Curs
 
 | Plan | Daily tool calls | Notes |
 |---|---|---|
-| Free | 20 | Top 5 candidates, 3 Weekly Picks, position analysis |
+| Free | 20 | Top 5 candidates (filters on Premium and Pro), 3 Weekly Picks, position analysis |
 | Premium | 100 | Full screener filters, roll suggestions |
-| Pro | Unlimited | Everything, plus the REST API |
+| Pro | Unlimited | Everything in Premium, with no daily limit |
 
-See https://secureputcalls.com/pricing.
+New accounts get a 7-day trial of Premium. See https://secureputcalls.com/pricing.
 
 ## Connect
 
-**Claude (claude.ai / Desktop):** Settings → Connectors → find **SecurePutCalls** in the directory, or *Add custom connector* with `https://secureputcalls.com/mcp`.
+**Claude (claude.ai / Desktop):** Settings → Connectors → find **SecurePutCalls** in the directory, or *Add custom connector* with `https://secureputcalls.com/mcp`. Optional: under the connector's **Permissions**, set **Read-only tools** to **Always allow** so Claude doesn't ask before each lookup.
 
 **Claude Code:**
 ```bash
@@ -58,12 +58,12 @@ Your client opens a browser window to sign in the first time.
 
 - "Which cash-secured puts expiring next week have no earnings before expiry?"
 - "Check the risk on NVDA before I sell a put."
-- "I'm short the AAPL 330 put expiring Oct 16, sold for $2.50. Take profit, let it expire or roll?"
+- "I sold an AAPL 230 put expiring Jan 15 for $2.40. Should I take profit, let it expire or roll?"
 - "Is this a good week to sell puts?"
 
 ## Support
 
-- Docs: https://secureputcalls.com/developer-docs
+- Docs: https://secureputcalls.com/claude-connector
 - Support: pritima@secureputcalls.com
 - Privacy: https://secureputcalls.com/privacy
 
