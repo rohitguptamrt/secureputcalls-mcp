@@ -8,7 +8,7 @@ Wheel strategy research for options income traders, inside Claude, ChatGPT, Curs
 
 - **Server URL:** `https://secureputcalls.com/mcp` (Streamable HTTP)
 - **Sign-in:** OAuth 2.0 with your SecurePutCalls account (free plan available). No API key or setup needed.
-- **Website:** [https://secureputcalls.com/claude-connector](https://secureputcalls.com/claude-connector?utm_source=claude_directory)
+- **Website:** [https://secureputcalls.com/claude-connector](https://secureputcalls.com/claude-connector?utm_source=github)
 - **Server card:** https://secureputcalls.com/.well-known/mcp/server-card.json
 
 ## Tools
@@ -63,7 +63,7 @@ Your client opens a browser window to sign in the first time.
 
 ## Support
 
-- Docs: https://secureputcalls.com/claude-connector?utm_source=claude_directory
+- Docs: https://secureputcalls.com/claude-connector?utm_source=github
 - Support: [pritima@secureputcalls.com](https://secureputcalls.com/contact)
 - Privacy: https://secureputcalls.com/privacy
 
