@@ -1,6 +1,6 @@
 <p align="center"><img src="logo.png" alt="SecurePutCalls" width="120" /></p>
 
-# SecurePutCalls MCP Server
+# SecurePutCalls MCP Server for Portfolio Management 
 
 Wheel strategy research for options income traders, inside Claude, ChatGPT, Cursor, VS Code and any other MCP client. Find cash-secured put and covered call candidates, check a ticker's risk before selling, read today's conditions for selling options, and analyze any short put or covered call (even one at your broker) with roll candidates.
 
